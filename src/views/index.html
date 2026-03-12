@@ -1,0 +1,156 @@
+{% extends "_template.html" %}
+
+
+{% block content %}
+
+
+
+<div class="layout-container">
+
+  <nav class="left-nav">
+    <div class="navigation-panel-container">
+      <p class="pretitle">Agent Configuration</p>
+      <p class="title">Prospecting Agent</p>
+      <div class="navigation-steps-container">
+        <button class="step-item">
+          <div class="step-indicator">
+            <div class="slds-progress-ring slds-progress-ring_complete lightning-progress-ring">
+              <div class="slds-progress-ring__progress">
+                <svg>
+                  <path class="slds-progress-ring__path" d="M 1 0 A 1 1 0 1 0 1 2.4492935982947064e-16 L 0 0"></path>
+                </svg>
+              </div>
+              <div class="slds-progress-ring__content">
+                <span class="slds-icon_container slds-icon-utility-success">
+                  <svg class="slds-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                      <path d="M8.8 19.6L1.2 12c-.3-.3-.3-.8 0-1.1l1-1c.3-.3.8-.3 1 0L9 15.7c.1.2.5.2.6 0L20.9 4.4c.2-.3.7-.3 1 0l1 1c.3.3.3.7 0 1L9.8 19.6c-.2.3-.7.3-1 0z"> 
+                      </path>
+                    </svg>
+                  </svg>
+                  <span class="slds-assistive-text">Complete</span>
+                </span>
+              </div>
+              <div class="slds-progress-ring__progress-head">
+                <svg viewBox="-1 -1 2 2"></svg>
+              </div>
+            </div>
+          </div>
+          <div class="step-label" class="">Getting Started</div>
+        </button>
+        <button class="step-item">
+          <div class="step-indicator">
+            <div class="slds-progress-ring slds-progress-ring_complete lightning-progress-ring">
+              <div class="slds-progress-ring__progress">
+                <svg>
+                  <path class="slds-progress-ring__path" d="M 1 0 A 1 1 0 1 0 1 2.4492935982947064e-16 L 0 0"></path>
+                </svg>
+              </div>
+              <div class="slds-progress-ring__content">
+                <span class="slds-icon_container slds-icon-utility-success">
+                  <svg class="slds-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                      <path d="M8.8 19.6L1.2 12c-.3-.3-.3-.8 0-1.1l1-1c.3-.3.8-.3 1 0L9 15.7c.1.2.5.2.6 0L20.9 4.4c.2-.3.7-.3 1 0l1 1c.3.3.3.7 0 1L9.8 19.6c-.2.3-.7.3-1 0z"> 
+                      </path>
+                    </svg>
+                  </svg>
+                  <span class="slds-assistive-text">Complete</span>
+                </span>
+              </div>
+              <div class="slds-progress-ring__progress-head">
+                <svg viewBox="-1 -1 2 2"></svg>
+              </div>
+            </div>
+          </div>
+          <div class="step-label" class="">Select Accounts</div>
+        </button>
+        <button class="step-item">
+          <div class="step-indicator">
+            <div class="slds-progress-ring slds-progress-ring_active-step">
+              <div class="slds-progress-ring__progress">
+                <svg viewBox="-1 -1 2 2">
+                  <path class="slds-progress-ring__path" d="M 1 0 A 1 1 0 1 0 1 2.4492935982947064e-16 L 0 0"></path>
+                </svg>
+              </div>
+              <div class="slds-progress-ring__content"></div>
+              <div class="slds-progress-ring__progress-head">
+                <svg viewBox="-1 -1 2 2"></svg>
+              </div>
+            </div>
+          </div>
+          <div class="step-label step-item--disabled" class="active">Prospect Assignment</div>
+        </button>
+        <button class="step-item">
+          <div class="step-indicator">
+            <div class="dot"></div>
+          </div>
+          <div class="step-label">Tools</div>
+        </button>
+      </div>
+     
+      <button class="home-cta slds-m-bottom_small">
+        <span class="slds-icon-utility-settings slds-icon_container slds-icon-text-default" title="settings">
+          <svg class="slds-icon slds-icon_xx-small" aria-hidden="true">
+            <use xlink:href="/assets/icons/utility-sprite/svg/symbols.svg#settings"></use>
+          </svg>
+          <span class="slds-assistive-text">Description of icon when needed</span>
+        </span>
+        <span class="home-cta-label">Advance Settings</span>
+      </button>
+      <button class="home-cta slds-m-bottom_small">
+        <span class="slds-icon-utility-home slds-icon_container slds-icon-text-default" title="home">
+          <svg class="slds-icon slds-icon_xx-small" aria-hidden="true">
+            <use xlink:href="/assets/icons/utility-sprite/svg/symbols.svg#home"></use>
+          </svg>
+          <span class="slds-assistive-text">Description of icon when needed</span>
+        </span>
+        <span class="home-cta-label">Home</span>
+      </button>
+      <button class="home-cta">
+        <span class="slds-icon-utility-arrow_left slds-icon_container slds-icon-text-default" title="collapse">
+          <svg class="slds-icon slds-icon_xx-small" aria-hidden="true">
+            <use xlink:href="/assets/icons/utility-sprite/svg/symbols.svg#arrow_left"></use>
+          </svg>
+          <span class="slds-assistive-text">Description of icon when needed</span>
+        </span>
+        <span class="home-cta-label">Collapse</span>
+  
+      </div>
+  </nav>
+  <div class="main-container">
+    <main class="content-container">
+      <header class="body-header">
+        <h1 class="h1-title">Prospect Assignment</h1>
+        <p class="description slds-m-top_xx-small">Assign prospects to agents based on their skills and availability.</p>
+      </header>
+      <section class="body-content" id="body-content">
+       {% include "form.html" %}
+
+      </section>
+    </main>
+    <aside class="preview">
+      <div class="preview-element">
+        <section class="preview-card slds-grid slds-grid_vertical slds-p-around_large slds-border_medium slds-border_default slds-radius_medium">
+          <div class="preview-card-header slds-no-flex">
+            <h2 class="slds-page-header__title slds-text-heading_small slds-truncate slds-m-bottom_medium">Preview</h2>
+          </div>
+          <div class="preview-card-body slds-grid slds-grid_vertical slds-grow">
+            <div class="slds-col slds-grid slds-grid_vertical " id="preview-content">
+              {% include "preview.html" %}
+            </div>
+          </div>
+          <div class="preview-card-footer slds-align_absolute-center">
+            <button class="slds-button slds-button_brand slds-kx-is-animating-from-click">Preview</button>
+          </div>
+        </section>
+      </div>
+    </aside>
+  </div>
+  <footer class="action-footer">
+    <div class="footer-container">
+      <button class="slds-button slds-button_brand"> Save and Continue</button>
+    </div>
+  </footer>
+</div>
+
+{% endblock %}
